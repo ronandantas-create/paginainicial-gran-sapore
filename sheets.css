@@ -1,0 +1,29 @@
+* {
+    box-sizing: border-box;
+    padding: auto;
+    margin: auto;
+}
+
+/* cabeçalho */
+.cabecalho {
+display: flex;
+justify-content: space-around;
+height: auto;
+padding: auto;
+background-color: #7f4c26;
+}
+
+.avatar {
+    --tamanho: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    width: var(--tamanho);
+    height: var(--tamanho);
+}
+.gran-sapore {
+    --tamanho: 70px;
+    font-family: sans-serif;
+    font-style: italic;
+    font-size: var(--tamanho);
+    font-weight: var(--tamanho);
+}
